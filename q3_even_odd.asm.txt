@@ -1,6 +1,6 @@
-; Name: Kareem mohamed abo el saud
-; Student ID: 2025003527
-; Section: 5
+; Name: Salah Eldin Mohamed Salah
+; Student ID: 2025002214
+; Section: 3
 ; Question: Q3 - Count Even and Odd Numbers
 
 LDA 2500H
